@@ -21,7 +21,7 @@ Nothing is calculated in the browser. Number inputs are read-only, and a request
 
 ## Status of the numbers
 
-The site is not built yet, so every run looks forward from 2026, with rain drawn from the 1901 to 2025 IMD daily record. Seven inputs are still assumptions until field data replace them, among them borewell yield (no borewell has been test-pumped), the runoff curve number, occupancy and water use, RO recovery and the tanker plan. The road is 315 m x 9 m from the site plan. The concept render is illustrative and not to scale.
+The site is not built yet, so every run looks forward from 2026, with rain drawn from the 1901 to 2025 IMD daily record. Seven inputs are still assumptions until field data replace them, among them borewell yield (no borewell has been test-pumped), the runoff curve number, occupancy and water use, RO recovery and the tanker plan. Site decisions of 18 November 2026 are included: 4 persons a flat, a closed reservoir (no evaporation), road runoff not collected (road 315 m x 9 m), and pure water only, with no flush chamber (RO concentrate and sludge leave by tanker). The concept render is illustrative and not to scale.
 
 ## How it was made
 
